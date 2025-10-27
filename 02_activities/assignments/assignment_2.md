@@ -12,22 +12,63 @@
       ```
       Your answer...
 
+Link to "good" visualization: https://www.census.gov/library/visualizations/interactive/age-sex-pyramid-for-the-united-states.html
 
+Why I classify it as good:
 
+The chart type (population pyramid) is appropriate for showing age/sex distribution of a population. It aligns the data (age groups, male/female) in a way that supports comparison across sexes and cohorts.
 
+It uses a clear visual structure: left side male, right side female, age groups stacked vertically. The viewer can quickly read where the bulges/deficits are.
 
+There is context: age groups are labelled, axes have meaningful scales, and the narration explains “baby boom”, “echo boom”, older female population etc. 
+Census.gov
 
+Simplicity and readability: it doesn’t overload with extraneous 3D effects, flashy colours, or multiple chart types in one visual. The design respects perceptual clarity.
+
+It tells a story (for example: aging population, shifts in demographic structure) rather than just presenting raw numbers.
+
+It has an interactive drill-down so that users can hover or click on an age group to see numeric counts
+
+Link to "bad" visualization: https://www.vislies.org/2023/gallery
+
+Why I classify it as bad:
+
+The axis inversion directly contradicts the intuitive visual convention that “upwards = more / worse”. By flipping the axis, the graphic communicates the opposite of what the underlying data show. The positioning/encoding of the chart should align with the meaning of the data – thus, the visualization is misleading 
+
+Because of its unconventional axis and poor labeling, the viewer must work harder to interpret it, increasing cognitive load and reducing accuracy (i.e., interpretive difficulty).
+
+It also likely lacks clear explanation or legend to alert the viewer to the reversed axis which would be needed to interpret it correctly.
+
+The chart also fails by omitting crucial context. For example, it's hard to tell what’s “normal” (e.g., are 800 deaths a lot or a little?). There is no national comparison, no baseline, and no per-capita adjustment.
+
+The chart used unnecessary gradients and shading, which can draw ones eye toward visual design rather than data.
 
       ```
     - How could this data visualization have been improved?  
       ```
       Your answer...
 
+How it could be improved - "Good" Visualization:
 
+The interactive drill-down could be imporoved or more informative by having or providing additional information such as % of population, historic changes, etc.
 
+It could be imporved by having it highlight key age cohorts with annotation or colour emphasis (e.g., the baby-boom bulge) to guide the viewer’s eye to the main insight.
 
+To ensure accessibility the colours of the chart could be changed so that they are colour-blind friendly and ensure text contrast is sufficient. This could also help improve readability.
 
+The chart could include an explicit “so what?” message —i.e., what are the implications of the age structure (for healthcare, pensions, labour market) to make it more actionable.
+      
+How it could be improved - "Bad" Visualization:
 
+Flip the Y-Axis to the standard orientation to align with viewer intuition (“up = more”). - e.g., place zero at the bottom and increasing values upwards.
+
+Provide clear annotation/footnotes explaining the axis scale and the legislative event context (so the viewer is not misled by presentation).
+
+Add a descriptive title such as “Gun Deaths Rose After Stand Your Ground Law (2005)” could help tells the story explicitly. Adding units to the axis labels would also help improve interpretability (e.g., “Number of Gun Homicides”). Alternatively, you could add clear footnotes explaining the axis scale and the legislative event context, as well as short annotations near key points which would elph tell the why behind the trend, not just the what.
+
+Could also add contectual references by include a baseline or national comparison line to show relative change. Could also use vertical lines or subtle shading to mark policy changes in conjunction with a legend that explains them them clearly.
+
+If the intent was to compare pre- and post-policy periods, a grouped bar chart or line chart with clear event marker may have been a better way to convey this.
       
       ```
 - Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 
